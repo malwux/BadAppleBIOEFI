@@ -1,4 +1,5 @@
-# ENGLISH
+# ENGLISH ☯
+
 Well, here’s my explanation of the finished project.
 
 Before uploading the video, I want to give a brief explanation of how I did it without uploading the source code.
@@ -44,11 +45,11 @@ I should mention that in both cases I tried to add music (the music you hear is 
 
 I’d like to thank all the programmers and the two AIs for helping me with this.
 
-And to everyone who participated in the Bad Apple!! project—thank you for creating an animation and song that are so perfect, portable, iconic, and so addictive to watch and listen to.
+And to everyone who participated in the Bad Apple!! project—thank you for creating an animation and song that are so perfect, portable, iconic, and so addictive to watch and listen to. God bless the Touhou community ❤️🍎
 
 ~ Malwux
 
-# ESPAÑOL
+# ESPAÑOL ☯
 
 Bueno, esta es mi explicación del proyecto terminado
 
@@ -95,6 +96,6 @@ Debo decir que en ambos intenté agregarles música (la música que se escucha l
 
 Agradezco a todos los programadores y a las 2 IAs por ayudarme en esto
 
-Y a todos los que participaron en el proyecto de Bad Apple!! por crear una animación y canción tan perfectas, portables, icónicas y tan adictivas de ver y escuchar.
+Y a todos los que participaron en el proyecto de Bad Apple!! por crear una animación y canción tan perfectas, portables, icónicas y tan adictivas de ver y escuchar. Dios bendiga la comunidad de Touhou ❤️🍎
 
 ~ Malwux
