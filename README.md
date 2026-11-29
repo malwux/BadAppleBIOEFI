@@ -1,4 +1,4 @@
-# ENGLISH ☯
+# ⬛ ENGLISH ⬜
 
 Well, here’s my explanation of the finished project.
 
@@ -49,7 +49,7 @@ And to everyone who participated in the Bad Apple!! project—thank you for crea
 
 ~ Malwux
 
-# ESPAÑOL ☯
+# ⬛ ESPAÑOL ⬜
 
 Bueno, esta es mi explicación del proyecto terminado
 
