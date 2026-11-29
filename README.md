@@ -2,8 +2,6 @@
 
 Well, here’s my explanation of the finished project.
 
-Before uploading the video, I want to give a brief explanation of how I did it without uploading the source code.
-
 After a long time testing and compiling code, solving puzzles, questioning, doubting, researching, planning, understanding, and testing, I finally managed—with the help of AI—to run “Bad Apple!!” in a virtual environment with UEFI firmware and a GPT disk (Win10) and BIOS with an MBR disk (Win7)
 
 How I did it on MBR (C++ and ASM):
@@ -52,8 +50,6 @@ And to everyone who participated in the Bad Apple!! project—thank you for crea
 # ⬛ ESPAÑOL ⬜
 
 Bueno, esta es mi explicación del proyecto terminado
-
-antes de subir el video, quiero dar una breve explicación de cómo lo hice sin subir código fuente
 
 Después de mucho tiempo probando y compilando códigos, resolviendo acertijos, cuestionar, dudar, investigar, planear, entender y probar. Finalmente logré con la asistencia de la IA reproducir Bad Apple!! en un entorno virtual con firmware UEFI/disco GPT (Win10) y BIOS/disco MBR (Win7)
 
