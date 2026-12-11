@@ -28,3 +28,14 @@ for either Legacy or UEFI depending on your BIOS.
 Whenever you want to try an update, 
 simply replace the files from the earlier versions 
 in C:\BadApple with the new ones from the repository.
+
+**Note about legacy graphics**
+My graphics mode will always be VGA.
+
+I acknowledge that, if I were to move down to older standards, I could implement MDA, CGA or EGA to achieve greater compatibility with older hardware, at the cost of more limited graphical capabilities.
+
+On the other hand, if I were to move up to more advanced standards, I could implement SVGA, VBE or XGA to achieve greater graphical capabilities, but at the cost of reduced compatibility.
+
+Both alternatives have something in common: they introduce additional implementation difficulties, complexity and maintenance overhead.
+
+For these reasons, I choose to stick with VGA. It offers the balance I am looking for between compatibility, graphical capabilities and complexity. Besides, I've grown quite fond of it, just as I have with GOP.
