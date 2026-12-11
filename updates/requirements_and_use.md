@@ -63,7 +63,7 @@ I didn't implement MIDI playback myself because I personally dislike the loud be
 
 As for WAV playback in UEFI, I consider it quite challenging, which is why I haven't attempted it myself.
 
-Anyone willing to take on either of these challenges will have my full support! And by support, I mean I'll gladly share my source code and cheer you on from the sidelines. I won't be actively helping with development, though. I want to rest too! Haha.
+Anyone willing to take on either of these challenges will have my full support! And by support, I mean I'll gladly share my source code and cheer you on from the sidelines. I won't be actively helping with development, though. I want to rest too! XD
 
 The only thing I'd ask is that you don't mind the AI usage disclosure I included in the first README.
 
