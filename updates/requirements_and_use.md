@@ -44,3 +44,33 @@ For these reasons, I choose to stick with VGA. It offers the balance I am lookin
 <img width="598" height="596" alt="2026-12-10" src="https://github.com/user-attachments/assets/79089ae7-914c-44f4-9f61-f9dda131dead" />
 
 Team VGA ❤️
+
+Mind you, I would like to say one last thing.
+
+In my opinion, it would be beautiful if someone created their own Bad Apple MBR player, using either their own techniques or mine, but experimenting with different video modes (the ones I mentioned).
+
+If anyone manages to create an MBR that uses a video mode other than VGA Mode 13h, I would absolutely love to hear about it. I'd be incredibly excited to see it!
+
+In fact, I'm willing to share my source code with anyone interested in achieving the same thing I did, but using a different video mode, whether it's older or newer than VGA.
+
+And yes, I understand that this could be significantly more difficult, but if anyone comes up with the idea of making Bad Apple run in another graphics mode, you'll have my full support and encouragement!
+
+As for UEFI, I'd also love to see someone add Bad Apple's original WAV audio to the player!
+
+The same goes for Legacy BIOS, but using MIDI instead.
+
+I didn't implement MIDI playback myself because I personally dislike the loud beeping sounds, and when I tried it, the result didn't sound much like Bad Apple at all.
+
+As for WAV playback in UEFI, I consider it quite challenging, which is why I haven't attempted it myself.
+
+Anyone willing to take on either of these challenges will have my full support! And by support, I mean I'll gladly share my source code and cheer you on from the sidelines. I won't be actively helping with development, though. I want to rest too! Haha.
+
+The only thing I'd ask is that you don't mind the AI usage disclosure I included in the first README.
+
+I'd genuinely love to see what other people can achieve by taking this project in directions I haven't explored myself!
+
+And of course, I have no problem with AI assistance, as long as people are transparent about it and acknowledge its use.
+
+Using AI doesn't automatically make you a programmer, and that's perfectly fine. I'm not a programmer myself, and I'm not ashamed to admit it. But anyone who uses AI should also admit it.
+
+I'd genuinely love to see what the community can come up with. 🖤🤍
