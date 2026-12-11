@@ -40,3 +40,7 @@ On the other hand, if I were to move up to more advanced standards, I could impl
 Both alternatives have something in common: they introduce additional implementation difficulties, complexity and maintenance overhead.
 
 For these reasons, I choose to stick with VGA. It offers the balance I am looking for between compatibility, graphical capabilities and complexity. Besides, I've grown quite fond of it, just as I have with GOP.
+
+<img width="598" height="596" alt="2026-12-10" src="https://github.com/user-attachments/assets/79089ae7-914c-44f4-9f61-f9dda131dead" />
+
+Team VGA ❤️
