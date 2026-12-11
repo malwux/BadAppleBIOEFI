@@ -30,6 +30,7 @@ simply replace the files from the earlier versions
 in C:\BadApple with the new ones from the repository.
 
 **Note about legacy graphics**
+
 My graphics mode will always be VGA.
 
 I acknowledge that, if I were to move down to older standards, I could implement MDA, CGA or EGA to achieve greater compatibility with older hardware, at the cost of more limited graphical capabilities.
