@@ -19,7 +19,7 @@ Simple File System Protocol (filesystem access)
 Loaded Image Protocol (EFI application information)
 and Runtime Services (ResetSystem)
 
-**VMware was not used; everything was tested in VirtualBox with Windows 10, 7, and XP.**
+**Neither VMware nor real hardware was used; everything was tested in VirtualBox with Windows 10, 7, and XP.**
 
 **HOW TO RUN THIS**
 
